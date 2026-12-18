@@ -1,6 +1,6 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f2f2f2;
+    background-color: #9fa5ac;
     margin: 0;
     padding: 20px;
     text-align: center;
@@ -23,25 +23,25 @@ p {
 }
 
 .car {
-    background-color: white;
+    background-color: rgb(30, 96, 196);
     padding: 25px;
     border-radius: 10px;
     box-shadow: 0 2px 8px #ccc;
 }
 
 .car h2 {
-    color: #222;
+    color: #bebcbc;
 }
 
 .car p {
-    color: #008000;
+    color: #b1b3b1;
     font-size: 18px;
     font-weight: bold;
 }
 
 .car a {
     display: inline-block;
-    background-color: #222;
+    background-color: #398d18;
     color: white;
     padding: 10px 20px;
     text-decoration: none;
