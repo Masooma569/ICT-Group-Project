@@ -1,61 +1,51 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Car Booking</title>
+    <title>DriveLux Booking</title>
     <link rel="stylesheet" href="booking.css">
-    <h1>Start Your Journey</h1>
-<p class="subtitle">Book your car and enjoy your journey</p>
 </head>
-
 <body>
 
-    <h1>Car Booking</h1>
+<header>
+    <h2>Drive<span>Lux</span></h2>
+    <a href="cars.html">Explore Cars</a>
+    <h1>Start Your Journey</h1>
+    <p>Book your dream car today</p>
+</header>
 
-<form>
+<div class="booking">
+    <h2>Car Booking Form</h2>
 
-    <label>Customer Name:</label>
-    <input type="text" placeholder="Enter your name">
+    <form>
+        <label>Customer Name</label>
+        <input type="text" placeholder="Enter your name" required>
 
-    <br><br>
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter your email" required>
 
-    <label>Email:</label>
-    <input type="email" placeholder="Enter your email">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter phone number" required>
 
-    <br><br>
+        <label>Pickup Location</label>
+        <input type="text" placeholder="Pickup location" required>
 
-    <label>Phone Number:</label>
-    <input type="text" placeholder="Enter phone number">
+        <label>Return Location</label>
+        <input type="text" placeholder="Return location" required>
 
-    <br><br>
+        <label>Pickup Date</label>
+        <input type="date" required>
 
-    <label>Pickup Location:</label>
-    <input type="text" placeholder="Enter pickup location">
+        <label>Return Date</label>
+        <input type="date" required>
 
-    <br><br>
+        <button type="button" onclick="confirmBooking()">
+            Confirm Booking
+        </button>
+    </form>
+</div>
 
-    <label>Return Location:</label>
-    <input type="text" placeholder="Enter return location">
-
-    <br><br>
-
-    <label>Pickup Date:</label>
-    <input type="date">
-
-    <br><br>
-
-    <label>Return Date:</label>
-    <input type="date">
-
-    <br><br>
-
-    <button type="button"
-     onclick="confirmBooking()">
-    Confirm Booking
-</button>
-
-</form>
+<footer>© DriveLux Car Rental</footer>
 
 <script src="booking.js"></script>
-
 </body>
 </html>
