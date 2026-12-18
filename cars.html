@@ -1,13 +1,17 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Available Cars - Rent Car</title>
     <link rel="stylesheet" href="cars.css">
 </head>
 <body>
 
-    <h1>Available Rental Cars</h1>
-    <p>Choose your car and enjoy your journey!</p>
+    <header>
+        <h1>Available Rental Cars</h1>
+        <p>Choose your car at the best price!</p>
+    </header>
 
     <div class="cars-container">
 
@@ -66,6 +70,35 @@
         </div>
 
     </div>
+
+    <section class="calculator">
+
+        <h2>Car Price Calculator</h2>
+
+        <label>Select Car:</label>
+
+        <select id="car">
+            <option value="4000">Suzuki Cultus - Rs. 4,000</option>
+            <option value="5000">Suzuki Swift - Rs. 5,000</option>
+            <option value="5500">Toyota Yaris - Rs. 5,500</option>
+            <option value="6000">Honda City - Rs. 6,000</option>
+            <option value="6500">Toyota Corolla - Rs. 6,500</option>
+            <option value="8000">Honda Civic - Rs. 8,000</option>
+            <option value="12000">Haval H6 - Rs. 12,000</option>
+            <option value="18000">BMW X5 - Rs. 18,000</option>
+            <option value="25000">Land Cruiser V8 - Rs. 25,000</option>
+        </select>
+
+        <label>Number of Days:</label>
+        <input type="number" id="days" min="1" placeholder="Enter days">
+
+        <button onclick="calculatePrice()">Calculate Price</button>
+
+        <h3 id="total">Total Price: Rs. 0</h3>
+
+    </section>
+
+    <script src="cars.js"></script>
 
 </body>
 </html>

@@ -23,7 +23,6 @@ a {
     text-decoration: none;
 }
 
-
 /* =========================
    NAVIGATION BAR
 ========================= */
@@ -76,9 +75,8 @@ a {
     color: #101B2D;
 }
 
-
 /* =========================
-   HERO SECTION
+   HOME PAGE HERO SECTION
 ========================= */
 
 .hero {
@@ -86,7 +84,6 @@ a {
     display: flex;
     align-items: center;
     padding: 80px 10%;
-
     background:
         linear-gradient(
             90deg,
@@ -94,7 +91,6 @@ a {
             rgba(9, 17, 31, 0.65)
         ),
         url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=85");
-
     background-size: cover;
     background-position: center;
 }
@@ -166,7 +162,6 @@ a {
     color: #101B2D;
 }
 
-
 /* =========================
    INTRODUCTION SECTION
 ========================= */
@@ -196,7 +191,6 @@ a {
     font-size: 16px;
     line-height: 2;
 }
-
 
 /* =========================
    FEATURES SECTION
@@ -247,7 +241,6 @@ a {
     line-height: 1.8;
 }
 
-
 /* =========================
    BOOKING SECTION
 ========================= */
@@ -270,7 +263,6 @@ a {
     margin-bottom: 30px;
     line-height: 1.8;
 }
-
 
 /* =========================
    TEAM SECTION
@@ -308,7 +300,6 @@ a {
     font-size: 14px;
 }
 
-
 /* =========================
    FOOTER
 ========================= */
@@ -331,9 +322,8 @@ a {
     margin-top: 25px;
 }
 
-
 /* =========================
-   RESPONSIVE DESIGN
+   HOME PAGE RESPONSIVE
 ========================= */
 
 @media (max-width: 850px) {
@@ -362,7 +352,6 @@ a {
     .team-container {
         flex-direction: column;
     }
-
 }
 
 @media (max-width: 480px) {
@@ -380,7 +369,6 @@ a {
         flex-direction: column;
         align-items: flex-start;
     }
-
 }
 
 /* =========================
@@ -409,9 +397,8 @@ a {
     line-height: 1.8;
 }
 
-
 /* =========================
-   CONTACT CONTENT
+   CONTACT PAGE CONTAINER
 ========================= */
 
 .contact-container {
@@ -467,7 +454,6 @@ a {
     color: #777777;
     font-size: 14px;
 }
-
 
 /* =========================
    CONTACT FORM
@@ -537,7 +523,6 @@ a {
     line-height: 1.6;
 }
 
-
 /* =========================
    CONTACT PAGE RESPONSIVE
 ========================= */
@@ -552,7 +537,6 @@ a {
     .contact-hero h1 {
         font-size: 38px;
     }
-
 }
 
 @media (max-width: 480px) {
@@ -564,5 +548,4 @@ a {
     .contact-hero h1 {
         font-size: 32px;
     }
-
 }
