@@ -1,4 +1,26 @@
 
+function adminLogin() {
+
+    let username = document.getElementById("adminUsername").value;
+    let password = document.getElementById("adminPassword").value;
+
+    // Demo login credentials
+    if (username === "admin" && password === "drive123") {
+
+        document.getElementById("loginSection").style.display = "none";
+
+        document.getElementById("dashboardSection").style.display = "block";
+
+        loadBookings();
+
+    } else {
+
+        document.getElementById("loginMessage").textContent =
+            "Invalid Username or Password!";
+    }
+}
+
+
 function loadBookings() {
 
     let bookings = JSON.parse(localStorage.getItem("bookings")) || [];
@@ -8,12 +30,25 @@ function loadBookings() {
     document.getElementById("totalCars").textContent = 9;
     document.getElementById("totalBookings").textContent = bookings.length;
 
+    let searchInput = document.getElementById("searchBooking");
+    let searchText = searchInput ? searchInput.value.toLowerCase() : "";
+
+    bookings = bookings.filter(function(booking) {
+        return (
+            booking.name.toLowerCase().includes(searchText) ||
+            booking.email.toLowerCase().includes(searchText) ||
+            booking.phone.includes(searchText) ||
+            booking.pickup.toLowerCase().includes(searchText) ||
+            booking.returnLocation.toLowerCase().includes(searchText)
+        );
+    });
+
     table.innerHTML = "";
 
     if (bookings.length === 0) {
         table.innerHTML = `
             <tr>
-                <td colspan="8">No bookings available</td>
+                <td colspan="8">No bookings found</td>
             </tr>
         `;
         return;
@@ -57,6 +92,7 @@ function loadBookings() {
     });
 }
 
+
 function deleteBooking(id) {
 
     let bookings = JSON.parse(localStorage.getItem("bookings")) || [];
@@ -70,4 +106,5 @@ function deleteBooking(id) {
     loadBookings();
 }
 
-loadBookings();
+
+document.getElementById("searchBooking").addEventListener("input", loadBookings);

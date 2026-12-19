@@ -133,3 +133,61 @@ footer {
         flex-wrap: wrap;
     }
 }
+
+/* Admin Login */
+
+#loginSection {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #061a2b;
+}
+
+.login-box {
+    background: #102c43;
+    border: 2px solid #f5bd4f;
+    border-radius: 12px;
+    padding: 40px;
+    width: 350px;
+    text-align: center;
+}
+
+.login-box h1 {
+    color: #f5bd4f;
+    margin-bottom: 12px;
+}
+
+.login-box p {
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #f5bd4f;
+    border-radius: 5px;
+    outline: none;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #f5bd4f;
+    color: #061a2b;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #e5a92e;
+}
+
+#loginMessage {
+    color: #ff7777;
+    margin-top: 15px;
+}
