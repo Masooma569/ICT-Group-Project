@@ -1,59 +1,143 @@
-body {
-    font-family: Arial, sans-serif;
-    background-color: #9fa5ac;
+* {
     margin: 0;
-    padding: 20px;
-    text-align: center;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-h1 {
-    color: #222;
-    margin-top: 20px;
+body {
+    background: #061a2b;
+    color: white;
+    font-family: Arial, sans-serif;
 }
 
-p {
-    color: #555;
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 4%;
+    border-bottom: 2px solid #f5bd4f;
 }
 
-.cars-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    margin-top: 30px;
+header h2 {
+    font-size: 30px;
 }
 
-.car {
-    background-color: rgb(121, 168, 240);
-    padding: 25px;
-    border-radius: 10px;
-    box-shadow: 0 2px 8px #ccc;
+span {
+    color: #f5bd4f;
 }
 
-.car h2 {
-    color: #1a1919;
+nav a, header > a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
 }
 
-.car p {
-    color: #2a2c2a;
-    font-size: 18px;
+nav a:hover {
+    color: #f5bd4f;
+}
+
+.hero {
+    padding: 55px 4%;
+    min-height: 280px;
+    background: linear-gradient(90deg, #061a2b, #123451);
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.explore, .car a {
+    display: inline-block;
+    background: #f5bd4f;
+    color: #061a2b;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
     font-weight: bold;
 }
 
+.heading {
+    text-align: center;
+    margin: 30px;
+    color: #f5bd4f;
+}
+
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.car {
+    display: flex;
+    align-items: center;
+    background: #102c43;
+    border: 1px solid #f5bd4f;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.car img {
+    width: 50%;
+    height: 155px;
+    object-fit: cover;
+}
+
+.car div {
+    padding: 12px;
+}
+
+.car h3 {
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.car h2 {
+    color: #f5bd4f;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
 .car a {
-    display: inline-block;
-    background-color: #398d18;
-    color: white;
-    padding: 10px 20px;
-    text-decoration: none;
-    border-radius: 5px;
+    padding: 9px 15px;
 }
 
-.car a:hover {
-    background-color: #444;
+.car a:hover, .explore:hover {
+    background: white;
 }
 
-@media (max-width: 700px) {
-    .cars-container {
+footer {
+    text-align: center;
+    padding: 25px;
+    margin-top: 25px;
+    border-top: 2px solid #f5bd4f;
+}
+
+@media (max-width: 800px) {
+    .car-container {
         grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 550px) {
+    .car-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 32px;
     }
 }

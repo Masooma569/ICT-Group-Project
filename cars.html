@@ -1,104 +1,123 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Available Cars - Rent Car</title>
+    <title>DriveLux Cars</title>
     <link rel="stylesheet" href="cars.css">
 </head>
 <body>
 
-    <header>
-        <h1>Available Rental Cars</h1>
-        <p>Choose your car at the best price!</p>
-    </header>
+    <h2>Drive<span>Lux</span></h2>
 
-    <div class="cars-container">
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cars.html">Cars</a>
+        <a href="booking.html">Booking</a>
+        <a href="offers.html">Offers</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
 
-        <div class="car">
-            <h2>Suzuki Cultus</h2>
-            <p>Rs. 4,000 / Day</p>
+    <a href="admin.html">Admin Dashboard</a>
+</header>
+
+<section class="hero">
+    <h1>Our <span>Premium</span> Fleet</h1>
+    <p>Choose from our luxury cars and<br>
+    experience the best ride in town.</p>
+    <a href="#cars" class="explore">Explore More</a>
+</section>
+
+<h2 class="heading" id="cars">Available Cars</h2>
+
+<div class="car-container">
+
+    <div class="car">
+        <img src="images/Suzuki-Cultus.jpg" alt="Suzuki Cultus">
+        <div>
+            <h3>Suzuki Cultus</h3>
+            <h2>Rs. 4,000 / Day</h2>
             <a href="booking.html">Book Now</a>
         </div>
-
-        <div class="car">
-            <h2>Suzuki Swift</h2>
-            <p>Rs. 5,000 / Day</p>
-            <a href="booking.html">Book Now</a>
-        </div>
-
-        <div class="car">
-            <h2>Toyota Yaris</h2>
-            <p>Rs. 5,500 / Day</p>
-            <a href="booking.html">Book Now</a>
-        </div>
-
-        <div class="car">
-            <h2>Honda City</h2>
-            <p>Rs. 6,000 / Day</p>
-            <a href="booking.html">Book Now</a>
-        </div>
-
-        <div class="car">
-            <h2>Toyota Corolla</h2>
-            <p>Rs. 6,500 / Day</p>
-            <a href="booking.html">Book Now</a>
-        </div>
-
-        <div class="car">
-            <h2>Honda Civic</h2>
-            <p>Rs. 8,000 / Day</p>
-            <a href="booking.html">Book Now</a>
-        </div>
-
-        <div class="car">
-            <h2>Haval H6</h2>
-            <p>Rs. 12,000 / Day</p>
-            <a href="booking.html">Book Now</a>
-        </div>
-
-        <div class="car">
-            <h2>BMW X5</h2>
-            <p>Rs. 18,000 / Day</p>
-            <a href="booking.html">Book Now</a>
-        </div>
-
-        <div class="car">
-            <h2>Land Cruiser V8</h2>
-            <p>Rs. 25,000 / Day</p>
-            <a href="booking.html">Book Now</a>
-        </div>
-
     </div>
 
-    <section class="calculator">
+    <div class="car">
+        <img src="images/Suzuki-Swift.jpg" alt="Suzuki Swift">
+        <div>
+            <h3>Suzuki Swift</h3>
+            <h2>Rs. 5,000 / Day</h2>
+            <a href="booking.html">Book Now</a>
+        </div>
+    </div>
 
-        <h2>Car Price Calculator</h2>
+    <div class="car">
+        <img src="images/Toyota-Yaris.jpg" alt="Toyota Yaris">
+        <div>
+            <h3>Toyota Yaris</h3>
+            <h2>Rs. 5,500 / Day</h2>
+            <a href="booking.html">Book Now</a>
+        </div>
+    </div>
 
-        <label>Select Car:</label>
+    <div class="car">
+        <img src="images/Honda-City.jpg" alt="Honda City">
+        <div>
+            <h3>Honda City</h3>
+            <h2>Rs. 6,000 / Day</h2>
+            <a href="booking.html">Book Now</a>
+        </div>
+    </div>
 
-        <select id="car">
-            <option value="4000">Suzuki Cultus - Rs. 4,000</option>
-            <option value="5000">Suzuki Swift - Rs. 5,000</option>
-            <option value="5500">Toyota Yaris - Rs. 5,500</option>
-            <option value="6000">Honda City - Rs. 6,000</option>
-            <option value="6500">Toyota Corolla - Rs. 6,500</option>
-            <option value="8000">Honda Civic - Rs. 8,000</option>
-            <option value="12000">Haval H6 - Rs. 12,000</option>
-            <option value="18000">BMW X5 - Rs. 18,000</option>
-            <option value="25000">Land Cruiser V8 - Rs. 25,000</option>
-        </select>
+    <div class="car">
+        <img src="images/Toyota-Corolla.jpg" alt="Toyota Corolla">
+        <div>
+            <h3>Toyota Corolla</h3>
+            <h2>Rs. 6,500 / Day</h2>
+            <a href="booking.html">Book Now</a>
+        </div>
+    </div>
 
-        <label>Number of Days:</label>
-        <input type="number" id="days" min="1" placeholder="Enter days">
+    <div class="car">
+        <img src="images/Honda-Civic.jpg" alt="Honda Civic">
+        <div>
+            <h3>Honda Civic</h3>
+            <h2>Rs. 8,000 / Day</h2>
+            <a href="booking.html">Book Now</a>
+        </div>
+    </div>
 
-        <button onclick="calculatePrice()">Calculate Price</button>
+    <div class="car">
+        <img src="images/Haval-H6.jpg" alt="Haval H6">
+        <div>
+            <h3>Haval H6</h3>
+            <h2>Rs. 12,000 / Day</h2>
+            <a href="booking.html">Book Now</a>
+        </div>
+    </div>
 
-        <h3 id="total">Total Price: Rs. 0</h3>
+    <div class="car">
+        <img src="images/BMW-X5.jpg" alt="BMW X5">
+        <div>
+            <h3>BMW X5</h3>
+            <h2>Rs. 18,000 / Day</h2>
+            <a href="booking.html">Book Now</a>
+        </div>
+    </div>
 
-    </section>
+    <div class="car">
+        <img src="images/land-cruiser.jpg" alt="Land Cruiser">
+        <div>
+            <h3>Land Cruiser V8</h3>
+            <h2>Rs. 25,000 / Day</h2>
+            <a href="booking.html">Book Now</a>
+        </div>
+    </div>
 
-    <script src="cars.js"></script>
+</div>
 
+<footer>
+    © 2026 DriveLux Car Rental |
+    Drive Luxury. Live Better.
+</footer>
+
+<script src="cars.js"></script>
 </body>
 </html>
