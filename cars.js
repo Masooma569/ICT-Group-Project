@@ -1,15 +1,17 @@
-function calculatePrice() {
+let buttons = document.querySelectorAll(".car a");
 
-    let price = document.getElementById("car").value;
-    let days = document.getElementById("days").value;
+buttons.forEach(function(button) {
 
-    if (days <= 0 || days === "") {
-        document.getElementById("total").innerHTML =
-            "Please enter valid days";
-    } else {
-        let total = price * days;
+    button.addEventListener("click", function() {
 
-        document.getElementById("total").innerHTML =
-            "Total Price: Rs. " + total;
-    }
-}
+        let car = button.parentElement;
+
+        let name = car.querySelector("h3").innerText;
+        let price = car.querySelector("h2").innerText;
+
+        sessionStorage.setItem("carName", name);
+        sessionStorage.setItem("carPrice", price);
+
+    });
+
+});
