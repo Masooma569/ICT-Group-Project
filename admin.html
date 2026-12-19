@@ -7,6 +7,22 @@
 </head>
 <body>
 
+<div id="loginSection">
+    <div class="login-box">
+        <h1>Admin Login</h1>
+        <p>Login to access Admin Dashboard</p>
+
+        <input type="text" id="adminUsername" placeholder="Username">
+
+        <input type="password" id="adminPassword" placeholder="Password">
+
+        <button onclick="adminLogin()">Login</button>
+
+        <p id="loginMessage"></p>
+    </div>
+</div>
+
+
 <header>
     <h2>Drive<span>Lux</span></h2>
 
@@ -37,6 +53,8 @@
     <h2 class="heading">All Bookings</h2>
 
     <div class="table-container">
+        <input type="text" id="searchBooking" placeholder="Search bookings...">
+        
         <table>
             <thead>
                 <tr>
