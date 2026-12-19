@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DriveLux Admin Dashboard</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<header>
+    <h2>Drive<span>Lux</span></h2>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cars.html">Cars</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+<section class="dashboard">
+    <h1>Admin Dashboard</h1>
+    <p>Manage your car rental bookings</p>
+
+    <div class="stats">
+        <div class="stat-box">
+            <h2 id="totalCars">9</h2>
+            <p>Total Cars</p>
+        </div>
+
+        <div class="stat-box">
+            <h2 id="totalBookings">0</h2>
+            <p>Total Bookings</p>
+        </div>
+    </div>
+
+    <h2 class="heading">All Bookings</h2>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Pickup</th>
+                    <th>Return</th>
+                    <th>Pickup Date</th>
+                    <th>Return Date</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="bookingTable">
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<footer>
+    © DriveLux Car Rental | Drive Luxury. Live Better.
+</footer>
+
+<script src="admin.js"></script>
+</body>
+</html>
