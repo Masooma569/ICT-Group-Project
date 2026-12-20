@@ -32,14 +32,17 @@ a {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 22px 8%;
+    padding: 22px 4%;
     border-bottom: 1px solid rgba(245, 189, 79, 0.35);
+    position: relative;
+    min-height: 80px;
 }
 
 .logo {
     color: #ffffff;
     font-size: 30px;
     font-weight: bold;
+    flex-shrink: 0;
 }
 
 .logo span {
@@ -49,8 +52,13 @@ a {
 .nav-links {
     display: flex;
     align-items: center;
+    justify-content: center;
     list-style: none;
     gap: 32px;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
 .nav-links a {
@@ -61,6 +69,18 @@ a {
 
 .nav-links a:hover {
     color: #f5bd4f;
+}
+
+.nav-links .login-btn {
+    border: 1px solid #f5bd4f;
+    color: #f5bd4f;
+    padding: 10px 22px;
+    border-radius: 4px;
+}
+
+.nav-links .login-btn:hover {
+    background-color: #f5bd4f;
+    color: #061a2b;
 }
 
 /* =========================
@@ -295,8 +315,9 @@ a {
 }
 
 .team-member p {
-    color: #c5ced8;
+    color: #f5bd4f;
     font-size: 14px;
+    font-weight: bold;
 }
 
 /* =========================
@@ -488,6 +509,8 @@ a {
     }
 
     .nav-links {
+        position: static;
+        transform: none;
         justify-content: center;
         flex-wrap: wrap;
         gap: 18px;
@@ -541,5 +564,6 @@ a {
         font-size: 32px;
     }
 }
+
 
 
