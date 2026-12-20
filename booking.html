@@ -37,7 +37,17 @@
 
         <label>Return Date</label>
         <input type="date" required>
+        <label>Selected Car:</label>
+        <input type="text" id="carName" readonly>
 
+        <label>Daily Rent:</label>
+        <input type="text" id="carPrice" readonly>
+
+        <label>Number of Days:</label>
+        <input type="number" id="days" min="1"
+       placeholder="Enter days" oninput="calculatePrice()" required>
+
+       <h3 id="total">Total Rent: Rs. 0</h3>
         <button type="button" onclick="confirmBooking()">
             Confirm Booking
         </button>
