@@ -16,7 +16,7 @@
 <div class="booking">
     <h2>Car Booking Form</h2>
 
-    <form>
+    <form id="bookingForm">
         <label>Customer Name</label>
         <input type="text" placeholder="Enter your name" required>
 
@@ -33,23 +33,18 @@
         <input type="text" placeholder="Return location" required>
 
         <label>Pickup Date</label>
-        <input type="date" required>
+        <input type="date" id="pickupDate" required>
 
         <label>Return Date</label>
-        <input type="date" required>
-        <label>Selected Car:</label>
-        <input type="text" id="carName" readonly>
-
-        <label>Daily Rent:</label>
-        <input type="text" id="carPrice" readonly>
+        <input type="date" id="returnDate" required>
 
         <label>Number of Days:</label>
         <input type="number" id="days" min="1"
-       placeholder="Enter days" oninput="calculatePrice()" required>
-
+       placeholder="Enter days"
+       required>
+       <button type="button" id="calculate">Calculate rent</button>
        <h3 id="total">Total Rent: Rs. 0</h3>
-        <button type="button" onclick="confirmBooking()">
-            Confirm Booking
+        <button type="submit">confirmBooking
         </button>
     </form>
 </div>

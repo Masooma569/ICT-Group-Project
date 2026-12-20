@@ -101,3 +101,16 @@ footer {
         font-size: 29px;
     }
 }
+#total {
+    margin-top: 20px;
+    padding: 15px;
+    background: #eef2f7;
+    color: #123c68;
+    border-radius: 7px;
+    text-align: center;
+}
+
+input[readonly] {
+    background: #e8edf4;
+    color: #102947;
+}
