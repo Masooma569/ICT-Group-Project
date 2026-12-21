@@ -35,11 +35,11 @@ function loadBookings() {
 
     bookings = bookings.filter(function(booking) {
         return (
-            booking.name.toLowerCase().includes(searchText) ||
-            booking.email.toLowerCase().includes(searchText) ||
-            booking.phone.includes(searchText) ||
-            booking.pickup.toLowerCase().includes(searchText) ||
-            booking.returnLocation.toLowerCase().includes(searchText)
+(booking.name || "").toLowerCase().includes(searchText) ||
+(booking.email || "").toLowerCase().includes(searchText) ||
+(booking.phone || "").includes(searchText) ||
+(booking.pickup || "").toLowerCase().includes(searchText) ||
+(booking.returnLocation || "").toLowerCase().includes(searchText)
         );
     });
 
