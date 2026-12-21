@@ -1,0 +1,92 @@
+
+/* COMMON DRIVELUX NAVIGATION BAR */
+
+.site-navbar {
+    width: 100%;
+    min-height: 82px;
+    background-color: #061A2B;
+    border-bottom: 1px solid rgba(245, 189, 79, 0.4);
+    display: flex;
+    align-items: center;
+    padding: 0 4%;
+    position: relative;
+    z-index: 100;
+    box-sizing: border-box;
+}
+
+.site-nav-inner {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.site-logo {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.site-logo span {
+    color: #F5BD4F;
+}
+
+.site-nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.site-nav-links li {
+    flex-shrink: 0;
+}
+
+.site-nav-links a {
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.site-nav-links a:hover {
+    color: #F5BD4F;
+}
+
+/* Admin Login button */
+
+.site-nav-links .admin-link {
+    color: #F5BD4F;
+    border: 1px solid #F5BD4F;
+    padding: 11px 18px;
+    border-radius: 4px;
+}
+
+.site-nav-links .admin-link:hover {
+    background-color: #F5BD4F;
+    color: #061A2B;
+}
+
+/* Responsive design */
+
+@media (max-width: 950px) {
+    .site-nav-inner {
+        flex-direction: column;
+        gap: 18px;
+        padding: 15px 0;
+    }
+
+    .site-nav-links {
+        flex-wrap: wrap;
+        gap: 16px 22px;
+    }
+}
