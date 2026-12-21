@@ -90,12 +90,15 @@ document.getElementById("bookingForm").addEventListener("submit", function (even
 
     event.preventDefault();
 
+
+
     let form = document.getElementById("bookingForm");
 
     if (!form.checkValidity()) {
         form.reportValidity();
         return;
     }
+
 
     let days = Number(daysInput.value);
     let rate = Number(price.replace(/[^0-9]/g, ""));

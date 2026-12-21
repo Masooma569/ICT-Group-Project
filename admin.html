@@ -4,81 +4,141 @@
 <head>
     <title>DriveLux Admin Dashboard</title>
     <link rel="stylesheet" href="admin.css">
+    <link rel="stylesheet" href="navbar.css">
 </head>
 <body>
 
+<!-- Main Navigation -->
+<nav class="site-navbar">
+    <div class="site-nav-inner">
+
+        <a href="index.html" class="site-logo">
+            Drive<span>Lux</span>
+        </a>
+
+        <ul class="site-nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cars.html">Our Cars</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="contact.html">Contact</a></li>
+
+            <li>
+                <a href="admin.html" class="admin-link">
+                    Admin Login
+                </a>
+            </li>
+        </ul>
+
+    </div>
+</nav>
+
+
+<!-- Admin Login Section -->
 <div id="loginSection">
     <div class="login-box">
+
         <h1>Admin Login</h1>
         <p>Login to access Admin Dashboard</p>
 
-        <input type="text" id="adminUsername" placeholder="Username">
+        <input
+            type="text"
+            id="adminUsername"
+            placeholder="Username"
+        >
 
-        <input type="password" id="adminPassword" placeholder="Password">
+        <input
+            type="password"
+            id="adminPassword"
+            placeholder="Password"
+        >
 
         <button onclick="adminLogin()">Login</button>
 
         <p id="loginMessage"></p>
+
     </div>
 </div>
 
 
-<header>
-    <h2>Drive<span>Lux</span></h2>
+<!-- Dashboard Section (Hidden Initially) -->
+<div id="dashboardSection" style="display: none;">
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="cars.html">Cars</a>
-        <a href="booking.html">Booking</a>
-        <a href="contact.html">Contact Us</a>
-    </nav>
-</header>
+    <header>
+        <h2>Drive<span>Lux</span></h2>
 
-<section class="dashboard">
-    <h1>Admin Dashboard</h1>
-    <p>Manage your car rental bookings</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="cars.html">Cars</a>
+            <a href="booking.html">Booking</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
 
-    <div class="stats">
-        <div class="stat-box">
-            <h2 id="totalCars">9</h2>
-            <p>Total Cars</p>
+
+    <!-- Dashboard Content -->
+    <section class="dashboard">
+
+        <h1>Admin Dashboard</h1>
+        <p>Manage your car rental bookings</p>
+
+        <div class="stats">
+
+            <div class="stat-box">
+                <h2 id="totalCars">9</h2>
+                <p>Total Cars</p>
+            </div>
+
+            <div class="stat-box">
+                <h2 id="totalBookings">0</h2>
+                <p>Total Bookings</p>
+            </div>
+
         </div>
 
-        <div class="stat-box">
-            <h2 id="totalBookings">0</h2>
-            <p>Total Bookings</p>
+        <h2 class="heading">All Bookings</h2>
+
+        <div class="table-container">
+
+            <input
+                type="text"
+                id="searchBooking"
+                placeholder="Search bookings..."
+            >
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Pickup</th>
+                        <th>Return</th>
+                        <th>Pickup Date</th>
+                        <th>Return Date</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="bookingTable">
+                </tbody>
+            </table>
+
         </div>
-    </div>
 
-    <h2 class="heading">All Bookings</h2>
+    </section>
 
-    <div class="table-container">
-        <input type="text" id="searchBooking" placeholder="Search bookings...">
-        
-        <table>
-            <thead>
-                <tr>
-                    <th>Name</th>
-                    <th>Email</th>
-                    <th>Phone</th>
-                    <th>Pickup</th>
-                    <th>Return</th>
-                    <th>Pickup Date</th>
-                    <th>Return Date</th>
-                    <th>Action</th>
-                </tr>
-            </thead>
 
-            <tbody id="bookingTable">
-            </tbody>
-        </table>
-    </div>
-</section>
+    <!-- Footer -->
+    <footer>
+        © DriveLux Car Rental | Drive Luxury. Live Better.
+    </footer>
 
-<footer>
-    © DriveLux Car Rental | Drive Luxury. Live Better.
-</footer>
+</div>
 
+
+<!-- JavaScript -->
 <script src="admin.js"></script>
+
 </body>
 </html>
+

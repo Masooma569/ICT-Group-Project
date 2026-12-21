@@ -3,21 +3,39 @@
 <head>
     <title>DriveLux Cars</title>
     <link rel="stylesheet" href="cars.css">
+    <link rel="stylesheet" href="navbar.css">
 </head>
 <body>
 
-<header>
-    <h2>Drive<span>Lux</span></h2>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="cars.html">Cars</a>
-        <a href="booking.html">Booking</a>
-        <a href="contact.html">Contact Us</a>
-    </nav>
 
-    <a href="admin.html">Admin Dashboard</a>
-</header>
+<nav class="site-navbar">
+
+    <div class="site-nav-inner">
+
+        <a href="index.html" class="site-logo">
+            Drive<span>Lux</span>
+        </a>
+
+        <ul class="site-nav-links">
+
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cars.html">Our Cars</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="contact.html">Contact</a></li>
+
+            <li>
+                <a href="admin.html" class="admin-link">
+                    Admin Login
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+</nav>
+
 
 <section class="hero">
     <h1>Our <span>Premium</span> Fleet</h1>
@@ -29,7 +47,7 @@
 
 <div class="car-container">
 
-    <div class="car">
+    <div class="car" data-category="economy">
         <img src="images/Suzuki-Cultus.jpg" alt="Suzuki Cultus">
         <div>
             <h3>Suzuki Cultus</h3>
@@ -38,7 +56,7 @@
         </div>
     </div>
 
-    <div class="car">
+    <div class="car" data-category="economy">
         <img src="images/Suzuki-Swift.jpg" alt="Suzuki Swift">
         <div>
             <h3>Suzuki Swift</h3>
@@ -47,8 +65,8 @@
         </div>
     </div>
 
-    <div class="car">
-        <img src="./images/Toyota-Yaris.jpg" alt="Toyota Yaris">
+    <div class="car" data-category="sedan">
+        <img src="images/Toyota-Yaris.jpg" alt="Toyota Yaris">
         <div>
             <h3>Toyota Yaris</h3>
             <h2>Rs. 8,500 / Day</h2>
@@ -56,7 +74,7 @@
         </div>
     </div>
 
-    <div class="car">
+    <div class="car" data-category="sedan">
         <img src="images/Honda-City.jpg" alt="Honda City">
         <div>
             <h3>Honda City</h3>
@@ -65,7 +83,7 @@
         </div>
     </div>
 
-    <div class="car">
+    <div class="car" data-category="sedan">
         <img src="./images/Toyota-Corolla.jpg" alt="Toyota Corolla">
         <div>
             <h3>Toyota Corolla</h3>
@@ -74,7 +92,7 @@
         </div>
     </div>
 
-    <div class="car">
+    <div class="car" data-category="sedan">
         <img src="images/Honda-Civic.jpg" alt="Honda Civic">
         <div>
             <h3>Honda Civic</h3>
@@ -83,7 +101,7 @@
         </div>
     </div>
 
-    <div class="car">
+    <div class="car" data-category="suv">
         <img src="images/Haval-H6.jpg" alt="Haval H6">
         <div>
             <h3>Haval H6</h3>
@@ -92,7 +110,7 @@
         </div>
     </div>
 
-    <div class="car">
+    <div class="car" data-category="luxury">
         <img src="images/BMW-M4.jpg" alt="BMW X5">
         <div>
             <h3>BMW M4</h3>
@@ -100,8 +118,7 @@
             <a href="booking.html">Book Now</a>
         </div>
     </div>
-
-    <div class="car">
+    <div class="car" data-category="suv">
        <img src="images/Land-Cruiser-v8.jpg" alt="Land Cruiser V8">
         <div>
             <h3>Land Cruiser V8</h3>
@@ -109,7 +126,59 @@
             <a href="booking.html">Book Now</a>
         </div>
     </div>
+    <div class="car" data-category="economy">
+        <img src="images/alto.jpg" alt="Suzuki Alto">
+        <div>
+            <h3>Suzuki Alto</h3>
+            <h2>Rs. 5,000 / Day</h2>
+            <a href="booking.html">Book Now</a>
+        </div>
+    </div>
 
+    <div class="car" data-category="economy">
+        <img src="images/Wagonr.jpg" alt="Suzuki Wagon R">
+        <div>
+            <h3>Suzuki Wagon R</h3>
+            <h2>Rs. 5,500 / Day</h2>
+            <a href="booking.html">Book Now</a>
+        </div>
+    </div>
+
+    <div class="car" data-category="suv">
+        <img src="images/sportage.jpg" alt="Kia Sportage">
+        <div>
+            <h3>Kia Sportage</h3>
+            <h2>Rs. 16,000 / Day</h2>
+            <a href="booking.html">Book Now</a>
+        </div>
+    </div>
+
+    <div class="car" data-category="suv">
+        <img src="images/Tucson.jpg" alt="Hyundai Tucson">
+        <div>
+            <h3>Hyundai Tucson</h3>
+            <h2>Rs. 15,000 / Day</h2>
+            <a href="booking.html">Book Now</a>
+        </div>
+    </div>
+
+    <div class="car" data-category="suv">
+        <img src="images/Fortuner.jpg" alt="Toyota Fortuner">
+        <div>
+            <h3>Toyota Fortuner</h3>
+            <h2>Rs. 28,000 / Day</h2>
+            <a href="booking.html">Book Now</a>
+        </div>
+    </div>
+
+    <div class="car" data-category="pickup">
+        <img src="images/Hilux.jpg" alt="Toyota Hilux">
+        <div>
+            <h3>Toyota Hilux</h3>
+            <h2>Rs. 22,000 / Day</h2>
+            <a href="booking.html">Book Now</a>
+        </div>
+    </div>
 </div>
 
 <footer>

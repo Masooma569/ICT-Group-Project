@@ -15,3 +15,21 @@ buttons.forEach(function(button) {
     });
 
 });
+function sortCars(order) {
+  let container = document.querySelector(".car-container");
+  let cars = Array.from(container.querySelectorAll(".car"));
+
+  function getPrice(car) {
+    return Number(car.querySelector("h2").innerText.replace(/[^0-9]/g, ""));
+  }
+
+  cars.sort(function (a, b) {
+    return order === "low" ? getPrice(a) - getPrice(b) : getPrice(b) - getPrice(a);
+  });
+
+  cars.forEach(function (car) {
+    container.appendChild(car);
+  });
+}
+
+sortCars("low");
