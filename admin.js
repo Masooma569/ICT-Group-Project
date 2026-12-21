@@ -48,7 +48,9 @@ function loadBookings() {
     if (bookings.length === 0) {
         table.innerHTML = `
             <tr>
-                <td colspan="8">No bookings found</td>
+                <td colspan="8" style="text-align: center; padding: 20px;">
+                     No bookings found. Try another search!
+               </td>
             </tr>
         `;
         return;
