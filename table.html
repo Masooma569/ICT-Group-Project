@@ -1,62 +1,219 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DriveLux | Car Comparison</title>
+
+    <title>DriveLux | Car Collection</title>
+
+    <link rel="stylesheet" href="navbar.css">
     <link rel="stylesheet" href="table.css">
 </head>
+
 <body>
 
-    <h1>DriveLux Car Collection</h1>
-    <p>Compare our available rental cars and choose the one that suits you.</p>
+    <!-- Navigation Bar -->
+    <nav class="site-navbar">
+        <div class="site-nav-inner">
 
-<table border="1">
-    <thead>
-        <tr>
-            <th>Car Name</th>
-            <th>Category</th>
-            <th>Daily Rent</th>
-            <th>Seating Capacity</th>
-            <th>Transmission</th>
-        </tr>
-    </thead>
+            <a href="index.html" class="site-logo">
+                Drive<span>Lux</span>
+            </a>
 
-    <tbody>
-        <tr>
-            <td>Toyota Corolla</td>
-            <td>Sedan</td>
-            <td>Rs. 8,000</td>
-            <td>5</td>
-            <td>Automatic</td>
-        </tr>
+            <ul class="site-nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="cars.html">Our Cars</a></li>
+                <li><a href="table.html">Car Comparison</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li>
+                    <a href="admin.html" class="admin-link">
+                        Admin Login
+                    </a>
+                </li>
+            </ul>
 
-        <tr>
-            <td>Honda Civic</td>
-            <td>Sedan</td>
-            <td>Rs. 10,000</td>
-            <td>5</td>
-            <td>Automatic</td>
-        </tr>
+        </div>
+    </nav>
 
-        <tr>
-            <td>Suzuki Alto</td>
-            <td>Hatchback</td>
-            <td>Rs. 4,000</td>
-            <td>4</td>
-            <td>Manual</td>
-        </tr>
 
-        <tr>
-            <td>Toyota Fortuner</td>
-            <td>SUV</td>
-            <td>Rs. 18,000</td>
-            <td>7</td>
-            <td>Automatic</td>
-        </tr>
-    </tbody>
-</table>
+    <!-- Page Heading -->
+    <section class="table-hero">
+
+        <p class="small-heading">EXPLORE OUR COLLECTION</p>
+
+        <h1>Our <span>Premium</span> Fleet</h1>
+
+        <p>
+            Compare our available vehicles and find the perfect ride
+            for your next journey.
+        </p>
+
+    </section>
+
+
+    <!-- Car Comparison Table -->
+    <section class="comparison-section">
+
+        <div class="section-title">
+            <h2>Available <span>Cars</span></h2>
+            <p>Explore all 15 vehicles available at DriveLux.</p>
+        </div>
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Sr. No.</th>
+                        <th>Car Name</th>
+                        <th>Category</th>
+                        <th>Daily Rental Price</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>01</td>
+                        <td>Suzuki Cultus</td>
+                        <td>Economy</td>
+                        <td>Rs. 5,700</td>
+                        <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>02</td>
+                        <td>Suzuki Swift</td>
+                        <td>Economy</td>
+                        <td>Rs. 5,500</td>
+                        <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>03</td>
+                        <td>Toyota Yaris</td>
+                        <td>Sedan</td>
+                        <td>Rs. 8,500</td>
+                        <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>04</td>
+                        <td>Honda City</td>
+                        <td>Sedan</td>
+                        <td>Rs. 7,500</td>
+                        <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>05</td>
+                        <td>Toyota Corolla</td>
+                        <td>Sedan</td>
+                        <td>Rs. 7,500</td>
+                        <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>06</td>
+                        <td>Honda Civic</td>
+                        <td>Sedan</td>
+                        <td>Rs. 12,000</td>
+                        <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>07</td>
+                        <td>Haval H6</td>
+                        <td>SUV</td>
+                        <td>Rs. 18,000</td>
+                        <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>08</td>
+                        <td>BMW M4</td>
+                        <td>Luxury</td>
+                        <td>Rs. 30,000</td>
+                        <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>09</td>
+                        <td>Land Cruiser V8</td>
+                        <td>SUV</td>
+                        <td>Rs. 35,000</td>
+                        <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>10</td>
+                        <td>Suzuki Alto</td>
+                        <td>Economy</td>
+                        <td>Rs. 5,000</td>
+                        <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>11</td>
+                        <td>Suzuki Wagon R</td>
+                        <td>Economy</td>
+                        <td>Rs. 5,500</td>
+                        <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>12</td>
+                        <td>Kia Sportage</td>
+                        <td>SUV</td>
+                        <td>Rs. 16,000</td>
+                        <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>13</td>
+                        <td>Hyundai Tucson</td>
+                        <td>SUV</td>
+                        <td>Rs. 15,000</td>
+                        <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>14</td>
+                        <td>Toyota Fortuner</td>
+                        <td>SUV</td>
+                        <td>Rs. 28,000</td>
+                        <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    </tr>
+
+                    <tr>
+                        <td>15</td>
+                        <td>Toyota Hilux</td>
+                        <td>Pickup</td>
+                        <td>Rs. 22,000</td>
+                        <td><a href="booking.html" class="book-btn">Book Now</a></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="table-footer">
+        <h2>Drive<span>Lux</span></h2>
+        <p>Drive Luxury. Live Better.</p>
+        <p>© 2026 DriveLux Car Rental. All Rights Reserved.</p>
+    </footer>
 
 </body>
 </html>
+

@@ -1,0 +1,206 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #061a2b;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+/* PAGE HERO */
+
+.table-hero {
+    background: linear-gradient(90deg, #061a2b, #123451);
+    padding: 75px 8%;
+    text-align: center;
+    border-bottom: 1px solid rgba(245, 189, 79, 0.3);
+}
+
+.small-heading {
+    color: #f5bd4f;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.table-hero h1 {
+    font-size: 48px;
+    margin-bottom: 18px;
+}
+
+.table-hero h1 span {
+    color: #f5bd4f;
+}
+
+.table-hero > p:last-child {
+    color: #c5ced8;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* COMPARISON SECTION */
+
+.comparison-section {
+    padding: 75px 7%;
+    background-color: #061a2b;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.section-title h2 span {
+    color: #f5bd4f;
+}
+
+.section-title p {
+    color: #c5ced8;
+    line-height: 1.7;
+}
+
+
+/* TABLE */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background-color: #102c43;
+    border: 1px solid rgba(245, 189, 79, 0.4);
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;
+}
+
+thead {
+    background-color: #f5bd4f;
+    color: #061a2b;
+}
+
+th {
+    padding: 19px 15px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+td {
+    padding: 17px 15px;
+    text-align: center;
+    border-bottom: 1px solid #294257;
+    color: #e0e6ec;
+    font-size: 14px;
+}
+
+tbody tr {
+    background-color: #102c43;
+    transition: 0.3s;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #0b2338;
+}
+
+tbody tr:hover {
+    background-color: #193d58;
+}
+
+
+/* BOOKING BUTTON */
+
+.book-btn {
+    display: inline-block;
+    background-color: #f5bd4f;
+    color: #061a2b;
+    padding: 9px 17px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.book-btn:hover {
+    background-color: white;
+    transform: translateY(-2px);
+}
+
+
+/* FOOTER */
+
+.table-footer {
+    background-color: #041321;
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid rgba(245, 189, 79, 0.4);
+}
+
+.table-footer h2 {
+    color: white;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.table-footer h2 span {
+    color: #f5bd4f;
+}
+
+.table-footer p {
+    color: #b9c4cf;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 950px) {
+
+    .table-hero h1 {
+        font-size: 38px;
+    }
+
+    .comparison-section {
+        padding: 60px 4%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .table-hero {
+        padding: 55px 5%;
+    }
+
+    .table-hero h1 {
+        font-size: 32px;
+    }
+
+    .section-title h2 {
+        font-size: 29px;
+    }
+
+    th, td {
+        padding: 14px 10px;
+    }
+
+}
+
