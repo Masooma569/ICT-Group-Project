@@ -564,6 +564,9 @@ a {
         font-size: 32px;
     }
 }
-
+.discount-btn:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 4px;
+}
 
 
