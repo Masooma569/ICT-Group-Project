@@ -1,82 +1,119 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>DriveLux Booking</title>
+
     <link rel="stylesheet" href="booking.css">
+    <link rel="stylesheet" href="navbar.css">
 </head>
+
 <body>
 
-<header>
-    
-<nav class="site-navbar">
-    <div class="site-nav-inner">
+    <!-- Common Navigation Bar -->
+    <nav class="site-navbar">
 
-        <a href="index.html" class="site-logo">
-            Drive<span>Lux</span>
-        </a>
+        <div class="site-nav-inner">
 
-        <ul class="site-nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="cars.html">Our Cars</a></li>
-            <li><a href="booking.html">Booking</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li>
-                <a href="admin.html" class="admin-link">Admin Login</a>
-            </li>
-        </ul>
+            <a href="index.html" class="site-logo">
+                Drive<span>Lux</span>
+            </a>
+
+            <ul class="site-nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="cars.html">Our Cars</a></li>
+
+                <li><a href="booking.html">Booking</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+                <li>
+                    <a href="admin.html" class="admin-link">
+                        Admin Login
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+    <!-- Booking Page Heading -->
+    <header>
+        <h1>Start Your Journey</h1>
+        <p>Book your dream car today</p>
+    </header>
+
+    <!-- Booking Form -->
+    <div class="booking">
+
+        <h2>Car Booking Form</h2>
+
+        <form id="bookingForm">
+
+            <label>Car Name</label>
+            <input type="text" id="carName" readonly>
+
+            <label>Car Price</label>
+            <input type="text" id="carPrice" readonly>
+
+            <label>Customer Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter phone number" required>
+
+            <label>Pickup Location</label>
+            <input type="text" placeholder="Pickup location" required>
+
+            <label>Return Location</label>
+            <input type="text" placeholder="Return location" required>
+
+            <label>Pickup Date</label>
+            <input type="date" id="pickupDate" required>
+
+            <label>Return Date</label>
+            <input type="date" id="returnDate" required>
+
+            <label>Number of Days:</label>
+            <input
+                type="number"
+                id="days"
+                min="1"
+                placeholder="Enter days"
+                required
+            >
+
+            <button type="button" id="calculate">
+                Calculate Rent
+            </button>
+
+            <h3 id="total">Total Rent: Rs. 0</h3>
+
+            <button type="submit">
+                Confirm Booking
+            </button>
+
+        </form>
 
     </div>
-</nav>
 
-<header>
-    <h1>Start Your Journey</h1>
-    <p>Book your dream car today</p>
+    <!-- Footer -->
+    <footer>
+        © DriveLux Car Rental
+    </footer>
 
-</header>
+    <script src="booking.js"></script>
 
-<div class="booking">
-    <h2>Car Booking Form</h2>
-
-    <form id="bookingForm">
-        <label>Car Name</label>
-        <input type="text" id="carName" readonly>
-
-        <label>Car Price</label>
-        <input type="text" id="carPrice" readonly>
-        <label>Customer Name</label>
-        <input type="text" placeholder="Enter your name" required>
-
-        <label>Email Address</label>
-        <input type="email" placeholder="Enter your email" required>
-
-        <label>Phone Number</label>
-        <input type="tel" placeholder="Enter phone number" required>
-
-        <label>Pickup Location</label>
-        <input type="text" placeholder="Pickup location" required>
-
-        <label>Return Location</label>
-        <input type="text" placeholder="Return location" required>
-
-        <label>Pickup Date</label>
-        <input type="date" id="pickupDate" required>
-
-        <label>Return Date</label>
-        <input type="date" id="returnDate" required>
-
-        <label>Number of Days:</label>
-        <input type="number" id="days" min="1"
-       placeholder="Enter days"
-       required>
-       <button type="button" id="calculate">Calculate rent</button>
-       <h3 id="total">Total Rent: Rs. 0</h3>
-        <button type="submit">confirmBooking
-        </button>
-    </form>
-</div>
-
-<footer>© DriveLux Car Rental</footer>
-
-<script src="booking.js"></script>
 </body>
 </html>
