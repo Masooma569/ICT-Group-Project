@@ -27,7 +27,7 @@ function loadBookings() {
 
     let table = document.getElementById("bookingTable");
 
-    document.getElementById("totalCars").textContent = 9;
+    document.getElementById("totalCars").textContent = 15;
     document.getElementById("totalBookings").textContent = bookings.length;
 
     let searchInput = document.getElementById("searchBooking");
