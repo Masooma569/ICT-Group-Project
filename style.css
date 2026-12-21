@@ -549,3 +549,57 @@ a {
         font-size: 32px;
     }
 }
+/* IST STUDENT DISCOUNT */
+
+.ist-discount {
+    background: linear-gradient(135deg, #061a2b, #153b55);
+    padding: 35px 20px;
+    text-align: center;
+    border-bottom: 3px solid #f5bd4f;
+}
+
+.discount-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.discount-tag {
+    background: #f5bd4f;
+    color: #061a2b;
+    padding: 7px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.discount-content h2 {
+    color: #f5bd4f;
+    font-size: 32px;
+    margin: 18px 0 10px;
+}
+
+.discount-content p {
+    color: white;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.discount-btn {
+    display: inline-block;
+    background: #f5bd4f;
+    color: #061a2b;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.discount-btn:hover {
+    background: #e5a92e;
+}
+
+@media (max-width: 600px) {
+    .discount-content h2 {
+        font-size: 25px;
+    }
+}
