@@ -16,37 +16,68 @@
 <div class="booking">
     <h2>Car Booking Form</h2>
 
-    <form id="bookingForm">
-        <label>Customer Name</label>
-        <input type="text" placeholder="Enter your name" required>
+<form id="bookingForm">
 
-        <label>Email Address</label>
-        <input type="email" placeholder="Enter your email" required>
+    <input type="hidden" id="carName">
+    <input type="hidden" id="carPrice">
 
-        <label>Phone Number</label>
-        <input type="tel" placeholder="Enter phone number" required>
+    <label>Customer Name</label>
+    <input type="text" id="customerName" placeholder="Enter your name" required>
 
-        <label>Pickup Location</label>
-        <input type="text" placeholder="Pickup location" required>
+    <label>Email Address</label>
+    <input type="email" id="email" placeholder="Enter your email" required>
 
-        <label>Return Location</label>
-        <input type="text" placeholder="Return location" required>
+    <label>Phone Number</label>
+    <input type="tel" id="phone" placeholder="Enter phone number" required>
 
-        <label>Pickup Date</label>
-        <input type="date" id="pickupDate" required>
+    <label>Pickup Location</label>
+    <input type="text" id="pickupLocation" placeholder="Pickup location" required>
 
-        <label>Return Date</label>
-        <input type="date" id="returnDate" required>
+    <label>Return Location</label>
+    <input type="text" id="returnLocation" placeholder="Return location" required>
 
-        <label>Number of Days:</label>
-        <input type="number" id="days" min="1"
-       placeholder="Enter days"
-       required>
-       <button type="button" id="calculate">Calculate rent</button>
-       <h3 id="total">Total Rent: Rs. 0</h3>
-        <button type="submit">confirmBooking
-        </button>
-    </form>
+    <label>Pickup Date</label>
+    <input type="date" id="pickupDate" required>
+
+    <label>Return Date</label>
+    <input type="date" id="returnDate" required>
+
+    <label>Number of Days</label>
+    <input type="number" id="days" min="1" placeholder="Enter days" required>
+
+    <label>Are you an IST student?</label>
+    <select id="istStudent" required>
+        <option value="">Select an option</option>
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+    </select>
+
+    <div id="istDetails" style="display: none;">
+
+        <label>IST Roll Number</label>
+        <input type="text" id="rollNumber" placeholder="Enter roll number">
+
+        <label>Department</label>
+        <select id="department">
+            <option value="">Select Department</option>
+            <option value="Computer Engineering">Computer Engineering</option>
+            <option value="Electrical Engineering">Electrical Engineering</option>
+            <option value="Aerospace Engineering">Aerospace Engineering</option>
+            <option value="Other">Other</option>
+        </select>
+
+    </div>
+
+    <button type="button" id="calculate">Calculate Rent</button>
+
+    <h3 id="total">Total Rent: Rs. 0</h3>
+    <h3 id="discount">Discount: Rs. 0</h3>
+    <h3 id="finalTotal">Final Rent: Rs. 0</h3>
+
+    <button type="submit">Confirm Booking</button>
+
+</form>
+
 </div>
 
 <footer>© DriveLux Car Rental</footer>
